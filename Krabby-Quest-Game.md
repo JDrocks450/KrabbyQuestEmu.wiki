@@ -1,6 +1,8 @@
 # Welcome to the Krabby Quest Game Wiki!
 This is related to aspects of how the Game Engine works.
 
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/d541e540-797e-4a7b-ab4b-ed2cb3bc4a80)
+
 # Gameplay Mechanics & Systems
 
 ## Block Parameters
