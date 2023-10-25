@@ -1,4 +1,4 @@
-### Welcome to the Krabby Quest Tools Sub!
+# Welcome to the Krabby Quest Tools Sub!
 This page is for all things Krabby Quest Tools.
 
 ## Getting Started
