@@ -51,24 +51,19 @@ Clicking on any **Level Data Block** will update the view to highlight all block
 This pane contains numerous cards each serving information about the currently selected **Level Data Block**. 
 
 **Level Data Block**
-
-See: [the Level Data Block wiki](https://github.com/JDrocks450/KrabbyQuestEmu/wiki/StinkyFile-Reference#level-data-block-structure)
+> See more: [Level Data Block wiki](https://github.com/JDrocks450/KrabbyQuestEmu/wiki/StinkyFile-Reference#level-data-block-structure)
 
 **Block Parameters** 
-
-See: Block Parameters
+> See more: [Block Parameters Programming Reference](https://github.com/JDrocks450/KrabbyQuestEmu/wiki/Krabby-Quest-Game#block-parameters)
 
 **Messages** 
-
-See: Level Messages
+> See more: [Level Strings](https://github.com/JDrocks450/KrabbyQuestEmu/wiki/StinkyFile-Reference#level-data-file-structure-lv5)
 
 **Map Data** 
-
-See: Map Data
+> See more: [Using Level Properties & Data](https://github.com/JDrocks450/KrabbyQuestEmu/wiki/StinkyFile-Reference#using-level-properties--data)
 
 **Todo List** 
-
-A legacy feature of the Editor that can list any **Level Data Blocks** in the level that have yet to be documented. This feature is rarely used as most **Level Data Blocks** have been documented and discovered. 
+> A legacy feature of the Editor that can list any **Level Data Blocks** in the level that have yet to be documented. This feature is rarely used as most > **Level Data Blocks** have been documented and discovered. 
 
 _Any changes made to this pane must have the Save All button pressed thereafter._
 
