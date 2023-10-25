@@ -136,3 +136,29 @@ The game will rotate the object to the cardinal direction selected.
 
 ### Layer and ID
 The layer and the ID of the **Level Data Block**. IDs are given to these by **StinkyFile** and are used to find this data in the **BlockDB**.
+
+----
+
+### Accessing Referenced Assets
+_Before using this feature in your code, make sure to use the Asset Database Editor to reference some assets first!_
+
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/dc65caf2-52cd-4e71-9f0f-144aabfc1587)
+
+Directly accessing this list, while **public** to empower developers, is ultimately not recommended. _Instead, try these helper methods._
+
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/7376cef0-59db-494a-b273-32fd25160bd8)
+
+`GetFirstTextureAsset` is a macro-function to help you find the first texture conveniently. 
+
+`GetReference` will return the Asset with the given AssetID. _This can be found in the AssetDB._
+
+`GetReferences` will return all Assets of the given type, `TEXTURE`, `MODEL`, and `SOUND`
+
+### Accessing Referenced Block Parameters
+_Before using this feature in your code, make sure to use the Level Editor to reference some Block Parameters first!_
+
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/e86a1627-71c3-4233-81eb-7720cbdcf1e6)
+
+`GetParameterByName` will help you get Parameters by their name and convert the type to the declared type safely. 
+
+For more information, visit: [Block Parameters Programming Reference](https://github.com/JDrocks450/KrabbyQuestEmu/wiki/Krabby-Quest-Game#block-parameters)
