@@ -97,6 +97,13 @@ _This is to save on memory/resources._
 
 As you can see, there are numerous values you can use in your code for various applications. 
 
+**Search Function Example**
+
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/d34985d2-f050-4dab-8485-b8c0816040ed)
+
+In this example, I am making a basic search function. I am using the Properties `Name` and `LevelWorldName` to help the user search for the level they would like to play. 
+_As you can see, accessing Level properties is simple by using the publicly-accessible properties on the `StinkyLevel` object._
+
 ### Reading Level Data Blocks
 ![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/1cb07779-74f6-4ef0-85d6-c5a05db1fa74)
 
