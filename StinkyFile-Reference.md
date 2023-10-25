@@ -3,7 +3,7 @@ This wiki is for all things StinkyFile -- the API powering the ability to extrac
 
 # Level Data Structure
 
-## Level Data File Structure
+## Level Data File Structure (*.lv5)
 `public partial class StinkyLevel`
  _See: StinkyLevel.cs_
 
@@ -60,6 +60,49 @@ DECORATIVE Data goes next, which is, again, `4 bytes * Rows * Columns`
 * `int32 LEVEL MUSIC` The music the level will play.
 
 See: `internal void LoadFromDat(byte[] data, int index)` in StinkyLevel.cs
+
+### Creating a Level Data File Parser
+Using the API is simple and straightforward. To load a level, do the following:
+
+Instantiate the `StinkyParser` object. This enables the ability to parse level data. 
+
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/b8e3c648-7c3c-4721-9f8f-90809622aa6d)
+
+The parser then has multiple functions such as:
+
+### Find All Levels in a Folder
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/94f9051a-d4b3-4a4d-81a9-e2b5e7b291b7)
+
+In this example, I used the parser's `FindAllLevels` function to find every level file stored in the **Workspace Directory** in a folder called _levels_. 
+
+
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/90f21ff9-30de-497a-85e8-2332eae180a5)
+
+I can then use the `StinkyParser.LevelInfo` property to iterate over all loaded `StinkyLevel` instances.
+
+### Loading a Singular Level
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/c35a47dc-eef1-43c9-9cfc-78017f7e95be)
+
+In this practical example, I used the `StinkyParser.LevelRead` function to load a level from a file path the user dropped into my program. 
+
+### Using Level Properties & Data
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/4267bd4a-d585-4903-9c1c-d3d0e5c77853)
+
+Before attempting to use the `StinkyLevel` instance that I have been given, I am careful to call `RefreshLevel` when ready to use the data.
+_This is to save on memory/resources._
+
+**`StinkyLevel` contains all of the metadata for a level file in the form of properties you can access in your code.** 
+
+<img src="https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/61017e0c-70b0-4e4e-b43d-6b3cdfb9a518" height=600px />
+
+As you can see, there are numerous values you can use in your code for various applications. 
+
+### Reading Level Data Blocks
+![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/1cb07779-74f6-4ef0-85d6-c5a05db1fa74)
+
+In this real-world example, I am using the `StinkyLevel.IntegralData` and `StinkyLevel.DecorationData` arrays to access `LevelDataBlock` instances containing data at specific X/Y coordinates as dictated by `row` and `column`.
+
+Using these `LevelDataBlock` instances, I can access the following data:
 
 ## Level Data Block Structure
 `public class LevelDataBlock` _See: LevelDataBlock.cs_
