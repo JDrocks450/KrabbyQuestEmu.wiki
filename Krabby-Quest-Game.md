@@ -84,10 +84,10 @@ There are a number of them to choose from:
 * **ScaleModel** - `boolean ScaleModel`
   - Deprecated. Unknown usage as it is a very early property.
 
-## Helpful Tip
+### Helpful Tip
 Some properties are only used if their accompanying script is attached to the Object. For example, **PushableScript** uses the **Pushable** property. If the object doesn't have attached the **PushableScript**, this property goes unnoticed. 
 
-## Using the Scripting API
+### Using the Scripting API
 These are used in the game engine easily. The Krabby Quest Game scripting API makes it easy to use these in your code. 
 
 ![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/c1d552f8-cc3c-46ef-810c-6b2e91cb8ac0)
