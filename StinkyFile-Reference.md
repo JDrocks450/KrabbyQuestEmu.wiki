@@ -140,7 +140,7 @@ The layer and the ID of the **Level Data Block**. IDs are given to these by **St
 ----
 
 ### Accessing Referenced Assets
-_Before using this feature in your code, make sure to use the Asset Database Editor to reference some assets first!_
+_Before using this feature in your code, make sure to use the [Asset Database Editor](https://github.com/JDrocks450/KrabbyQuestEmu/wiki/Krabby-Quest-Tools/#the-asset-database-editor) to reference some assets first!_
 
 ![image](https://github.com/JDrocks450/KrabbyQuestEmu/assets/16988651/dc65caf2-52cd-4e71-9f0f-144aabfc1587)
 
