@@ -1,5 +1,7 @@
-# Welcome to the StinkyFile Sub!
+# Welcome to the StinkyFile Wiki!
 This wiki is for all things StinkyFile -- the API powering the ability to extract, view, and maintain the files used in the Original Game. 
+
+# Level Data Structure
 
 ## Level Data File Structure
 `public partial class StinkyLevel`
