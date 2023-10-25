@@ -52,7 +52,7 @@ This pane contains numerous cards each serving information about the currently s
 
 **Level Data Block**
 
-See: Level Data Blocks. 
+See: [the Level Data Block wiki](https://github.com/JDrocks450/KrabbyQuestEmu/wiki/StinkyFile-Reference#level-data-block-structure)
 
 **Block Parameters** 
 
